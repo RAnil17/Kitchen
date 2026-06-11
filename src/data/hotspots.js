@@ -1,0 +1,78 @@
+// Kitchen Visualizer Hotspot Positions
+// x, y are percentage values (0-100) relative to the kitchen image container
+// Adjust these values to precisely match your actual kitchen image
+
+export const HOTSPOTS = [
+  {
+    id: 'refrigerator',
+    label: 'Refrigerator',
+    category: 'refrigerators',
+    x: 8,
+    y: 38,
+    icon: '❄️',
+    description: 'Built-in & Freestanding Refrigerators',
+  },
+  {
+    id: 'chimney',
+    label: 'Chimney',
+    category: 'chimneys',
+    x: 50,
+    y: 15,
+    icon: '💨',
+    description: 'Auto-Clean Wall & Island Chimneys',
+  },
+  {
+    id: 'hob',
+    label: 'Hob',
+    category: 'hobs',
+    x: 50,
+    y: 60,
+    icon: '🔥',
+    description: 'Gas & Induction Hobs',
+  },
+  {
+    id: 'oven',
+    label: 'Built-in Oven',
+    category: 'ovens',
+    x: 82,
+    y: 52,
+    icon: '🍕',
+    description: 'Built-in Multifunction Ovens',
+  },
+  {
+    id: 'microwave',
+    label: 'Microwave',
+    category: 'microwaves',
+    x: 82,
+    y: 35,
+    icon: '📡',
+    description: 'Built-in Microwave Ovens',
+  },
+  {
+    id: 'dishwasher',
+    label: 'Dishwasher',
+    category: 'dishwashers',
+    x: 70,
+    y: 72,
+    icon: '🍽️',
+    description: 'Free-standing & Integrated Dishwashers',
+  },
+  {
+    id: 'sink',
+    label: 'Sink',
+    category: 'sinks',
+    x: 35,
+    y: 65,
+    icon: '🚰',
+    description: 'Premium Kitchen Sinks & Faucets',
+  },
+  {
+    id: 'water-purifier',
+    label: 'Water Purifier',
+    category: 'water-purifiers',
+    x: 20,
+    y: 58,
+    icon: '💧',
+    description: 'RO + UV Water Purifiers',
+  },
+];
