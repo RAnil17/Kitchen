@@ -1,9 +1,37 @@
 import { Link } from 'react-router-dom';
 import { CATEGORIES } from '../../data/categories';
 
+// Fallback gradient colors per category if image fails
+const FALLBACK_GRADIENTS = {
+  chimneys:        'linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)',
+  hobs:            'linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%)',
+  ovens:           'linear-gradient(135deg, #1e3a5f 0%, #1e40af 100%)',
+  microwaves:      'linear-gradient(135deg, #1f2937 0%, #374151 100%)',
+  dishwashers:     'linear-gradient(135deg, #0f4c75 0%, #1b6ca8 100%)',
+  sinks:           'linear-gradient(135deg, #1a2a1a 0%, #2d4a2d 100%)',
+  'water-purifiers': 'linear-gradient(135deg, #0c3547 0%, #1a6985 100%)',
+  refrigerators:   'linear-gradient(135deg, #1a1a3e 0%, #2d2d6e 100%)',
+};
+
+// Best object-position per image type
+const IMG_POSITION = {
+  chimneys:        'center center',
+  hobs:            'center center',
+  ovens:           'center center',
+  microwaves:      'center center',
+  dishwashers:     'center top',
+  sinks:           'center center',
+  'water-purifiers': 'center center',
+  refrigerators:   'center center',
+};
+
 export default function FeaturedCategories() {
   const featured = CATEGORIES[0]; // Chimneys as hero
   const rest = CATEGORIES.slice(1, 7); // Next 6 categories
+
+  const handleImgError = (e) => {
+    e.target.style.display = 'none';
+  };
 
   return (
     <section className="py-20 bg-white" id="categories">
@@ -23,10 +51,16 @@ export default function FeaturedCategories() {
             className="lg:col-span-1 lg:row-span-2 relative group overflow-hidden block"
             style={{ minHeight: '420px' }}
           >
+            <div
+              className="absolute inset-0"
+              style={{ background: FALLBACK_GRADIENTS[featured.id] }}
+            />
             <img
               src={featured.image}
               alt={featured.label}
+              onError={handleImgError}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 absolute inset-0"
+              style={{ objectPosition: IMG_POSITION[featured.id] }}
               loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
@@ -52,10 +86,17 @@ export default function FeaturedCategories() {
                 className="relative group overflow-hidden block"
                 style={{ minHeight: '190px' }}
               >
+                {/* Fallback background */}
+                <div
+                  className="absolute inset-0"
+                  style={{ background: FALLBACK_GRADIENTS[cat.id] }}
+                />
                 <img
                   src={cat.image}
                   alt={cat.label}
+                  onError={handleImgError}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 absolute inset-0"
+                  style={{ objectPosition: IMG_POSITION[cat.id] }}
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10 group-hover:from-black/90 transition-all duration-300" />

@@ -3,6 +3,7 @@ import FeaturedCategories from '../components/sections/FeaturedCategories';
 import BestSellers from '../components/sections/BestSellers';
 import PriceTransparency from '../components/sections/PriceTransparency';
 import BrandShowcase from '../components/sections/BrandShowcase';
+import KitchenPackages from '../components/sections/KitchenPackages';
 import ProjectGallery from '../components/sections/ProjectGallery';
 import KitchenBuilder from '../components/sections/KitchenBuilder';
 import ConsultationCTA from '../components/sections/ConsultationCTA';
@@ -28,13 +29,16 @@ export default function Home() {
       {/* Section 5: Brand Showcase */}
       <BrandShowcase />
 
-      {/* Section 6: Real Project Gallery */}
+      {/* Section 6: Kitchen Packages */}
+      <KitchenPackages />
+
+      {/* Section 7: Real Project Gallery */}
       <ProjectGallery />
 
-      {/* Section 7: Build My Kitchen */}
+      {/* Section 8: Build My Kitchen */}
       <KitchenBuilder />
 
-      {/* Section 8: Consultation CTA */}
+      {/* Section 9: Consultation CTA */}
       <ConsultationCTA />
     </>
   );

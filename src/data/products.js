@@ -71,13 +71,14 @@ const IMG = {
     '/products/water-purifiers/9.jpg',
     '/products/water-purifiers/10.jpg',
   ],
-  // Sinks
+  // Sinks & Faucets — local product shots
   sink: [
-    'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?w=900&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1556909148-f62a7f5c1c67?w=900&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=900&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=900&q=85&auto=format&fit=crop',
+    '/products/sink and faucet/1.jpg',
+    '/products/sink and faucet/2.jpg',
+    '/products/sink and faucet/3.jpg',
+    '/products/sink and faucet/4.jpg',
+    '/products/sink and faucet/5.jpg',
+    '/products/sink and faucet/6.jpg',
   ],
   // Microwaves
   microwave: [
